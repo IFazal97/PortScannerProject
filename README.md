@@ -35,3 +35,11 @@ Clone the repository and run the scanner script from the terminal:
 ```bash
 python port_scanner.py <target> <start_port> <end_port> [--timeout TIMEOUT] [--threads THREADS]
 ```
+
+---
+
+## Ethical Usage Notice
+
+This port scanner is intended for educational and authorized security testing only.  
+Scanning networks or devices without explicit permission is illegal and unethical.  
+Always obtain proper authorization before using this tool on any network or system.
